@@ -39,7 +39,7 @@ describe('Integración real con MSW (REST + GraphQL + Redux)', () => {
     // Aunque data.js tiene 11 libros de Ficción, el backend mock entrega máximo 10
     expect(tarjetas).toHaveLength(10);
     expect(screen.getByTestId('contador-libros')).toHaveTextContent(
-      'Mostrando 10 libros (máximo 10 por género)'
+      'Mostrando 10 libros'
     );
 
     // Navegar al detalle del primer libro (consumido vía GraphQL)

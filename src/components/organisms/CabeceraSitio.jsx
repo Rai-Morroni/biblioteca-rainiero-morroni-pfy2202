@@ -23,7 +23,7 @@ export function CabeceraSitio() {
     <header className="sticky top-0 z-30 bg-white border-b border-slate-200">
       {/* Franja superior informativa */}
       <div className="bg-[#e8f5f1] text-[#0b3b5b] text-xs font-medium text-center py-1.5 px-4">
-        Biblioteca Lecturas para Todos · Consulta abierta de catálogo y préstamos (sin inicio de sesión)
+        Biblioteca Lecturas para Todos · Consulta abierta de catálogo y préstamos
       </div>
 
       <div className="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row items-center justify-between gap-4">

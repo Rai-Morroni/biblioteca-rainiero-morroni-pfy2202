@@ -102,7 +102,6 @@ export function CatalogoLibros() {
           </h2>
           <p data-testid="contador-libros" className="text-xs text-slate-500 mt-0.5">
             Mostrando {librosVisibles.length} libros
-            {generoActivo !== 'Todos' ? ' (máximo 10 por género)' : ''}
           </p>
         </div>
 
